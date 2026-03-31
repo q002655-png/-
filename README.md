@@ -1,0 +1,2 @@
+# -
+name: Build and submit  on:   push:     branches: ['main']  jobs:   build_android:     name: Build Android app     type: build     params:       platform: android       profile: production   build_ios:     name: Build iOS app     type: build     params:       platform: ios       profile: production   submit_android
